@@ -267,7 +267,6 @@ const DELAR = [
       { form: 'box', pos: [0, -0.07, 0], storlek: [0.58, 0.06, 0.28] },              // ramlageröverfall
       { form: 'box', pos: [0, 0.31, 0], storlek: [0.60, 0.12, 0.22] },               // topplock
       { form: 'box', pos: [0.32, 0.14, 0], storlek: [0.04, 0.42, 0.24] },            // kamkedjekåpa
-      { form: 'rbox', pos: [0, 0.26, -0.33], storlek: [0.56, 0.15, 0.11] },          // insugsgrenrör (DISA)
       ...[-0.25, -0.15, -0.05, 0.05, 0.15, 0.25].map((x) => ({ form: 'cylinder', pos: [x, 0.30, -0.20], storlek: [0.022, 0.16], axel: 'z' })),
       { form: 'tube', radie: 0.024, banor: [[[0.25, 0.30, 0.12], [0.15, 0.18, 0.22], [0.06, -0.04, 0.22]], [[-0.25, 0.30, 0.12], [-0.15, 0.18, 0.22], [-0.06, -0.04, 0.22]]] }, // avgasgrenrör
       { form: 'cylinder', pos: [0.37, 0, 0], storlek: [0.09, 0.04], axel: 'x' },     // vevaxelremskiva
@@ -287,6 +286,11 @@ const DELAR = [
     source: K_ETK + ' (11 36 7 541 692, 2 st, övre insug och undre avgas). Läge enligt DIY-beskrivningar (e90post, 5series.net), ej uppmätt.', approx: true, ram: 'motor', pos: [0.29, 0.30, 0.12], former: [
       { form: 'cylinder', pos: [0, 0.03, 0], storlek: [0.012, 0.035], axel: 'z' },
       { form: 'cylinder', pos: [0, -0.03, 0], storlek: [0.012, 0.035], axel: 'z' },
+    ] },
+  { id: 'insugsror', namn: 'Insugsröret (DISA-grenröret)', grupp: 'motor', ref: '63, 59 del 5', beskrivning: 'Plastgrenröret på motorns vänstra sida (insugssidan) som fördelar luften till de sex cylindrarna, med DISA-ventilen. Gasspjällhuset sitter framtill. Under röret sitter spridarna och, på tidiga N52, CCV:n - röret måste av för att komma åt dem.',
+    source: K_ETK + ' (11 61 Insugsgrenrör). Form schematisk, mått ej uppmätta.', approx: true, ram: 'motor', pos: [0, 0.26, -0.33], former: [
+      { form: 'rbox', pos: [0, 0, 0], storlek: [0.56, 0.15, 0.11] },
+      ...[-0.25, -0.15, -0.05, 0.05, 0.15, 0.25].map((x) => ({ form: 'tube', radie: 0.02, banor: [[[x, -0.02, 0.05], [x, 0.0, 0.10], [x, 0.04, 0.13]]] })),
     ] },
   { id: 'ccv', namn: 'CCV - oljeavskiljare med membran (vevhusventilation)', grupp: 'motor', ref: '63, 93, B38', beskrivning: 'Vevhusventilationens oljeavskiljare. På tidiga N52 (som GGG, 2006) en egen del på motorblockets vänstra sida (insugssidan), under insugsgrenröret. Leder vevhusgaserna till insuget; membranet reglerar undertrycket. Ett trasigt membran släpper in omätt luft, vilket ger mager blandning på tomgång.',
     source: K_ETK + ' (11 61 7 531 423); läge under insugsröret enligt Schmiedmann och Turner Motorsport (tidig N52). Exakt läge och form ej uppmätt.', approx: true, ram: 'motor', pos: [0, 0.13, -0.17], former: [
