@@ -292,6 +292,11 @@ const DELAR = [
       { form: 'rbox', pos: [0, 0, 0], storlek: [0.56, 0.15, 0.11] },
       ...[-0.25, -0.15, -0.05, 0.05, 0.15, 0.25].map((x) => ({ form: 'tube', radie: 0.02, banor: [[[x, -0.02, 0.05], [x, 0.0, 0.10], [x, 0.04, 0.13]]] })),
     ] },
+  { id: 'gasspjall', namn: 'Gasspjällhuset', grupp: 'motor', ref: '63', beskrivning: 'Det elektroniska gasspjället framtill på insugsröret, på motorns vänstra sida. Luften kommer från luftfilterlådan via luftmassemätaren och insugsslangen. Oljedimman från vevhusventilationen lägger en sotig beläggning här.',
+    source: K_ETK + ' (13 54 Gasspjällhus; packning 13 54 7 522 361). Läge framtill på insugsröret; form och mått ej uppmätta.', approx: true, ram: 'motor', pos: [0.33, 0.27, -0.33], former: [
+      { form: 'cylinder', pos: [0, 0, 0], storlek: [0.045, 0.07], axel: 'x' },
+      { form: 'box', pos: [0, 0, 0.06], storlek: [0.06, 0.07, 0.05] },
+    ] },
   { id: 'ccv', namn: 'CCV - oljeavskiljare med membran (vevhusventilation)', grupp: 'motor', ref: '63, 93, B38', beskrivning: 'Vevhusventilationens oljeavskiljare. På tidiga N52 (som GGG, 2006) en egen del på motorblockets vänstra sida (insugssidan), under insugsgrenröret. Leder vevhusgaserna till insuget; membranet reglerar undertrycket. Ett trasigt membran släpper in omätt luft, vilket ger mager blandning på tomgång.',
     source: K_ETK + ' (11 61 7 531 423); läge under insugsröret enligt Schmiedmann och Turner Motorsport (tidig N52). Exakt läge och form ej uppmätt.', approx: true, ram: 'motor', pos: [0, 0.13, -0.17], former: [
       { form: 'rbox', pos: [0, 0, 0], storlek: [0.22, 0.09, 0.06] },
@@ -583,6 +588,10 @@ const NOTER = {
     arbete: 'Inte gjorda. Skruva ur, fotografera silarna, rengör, nya o-ringar, 15 Nm. Byt ventil bara om silen inte blir ren.',
     inkop: 'O-ringar 11 36 7 507 729: hämtade 2026-12-16, 105 kr för två. Ventil 11 36 7 541 692 original 549 kr/st, bara vid behov.',
     timing: 'Inte bestämt (2026-12-16). 2A87 står kvar som icke-aktiv efter raderingen i oktober; att felet satts igen är inte bekräftat (93). Stetoskop och oljetryck först (99).' },
+  'gasspjall': {
+    arbete: 'Rengörs med gasspjällsrengöring på trasa när det är av vid CCV-jobbet. Håll spjället öppet för hand, spraya inte i elektroniken. Ny packning.',
+    inkop: 'Packning 13 54 7 522 361 och en sprayburk gasspjällsrengöring (67, 39).',
+    timing: 'I samma jobb som CCV:n (63, 2026-12-16).' },
   'ccv': {
     arbete: 'Misstänkt läcka: trimmarna +35-45 % på tomgång men +4-13 % vid 2 500 rpm (93, 2026-12-16). Först handsktestet på oljelocket, sedan röktest. Byte kräver att insugsröret tas av; byt slangarna och insugsrörets 6 packningar samtidigt. Ägaren bedömer att det går att göra själv.',
     inkop: 'CCV original 11 61 7 531 423, ca 2 000 kr; med slangar ca 1,5-2,5 tkr (39). Köps först när testerna pekar hit.',
