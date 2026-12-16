@@ -288,6 +288,12 @@ const DELAR = [
       { form: 'cylinder', pos: [0, 0.03, 0], storlek: [0.012, 0.035], axel: 'z' },
       { form: 'cylinder', pos: [0, -0.03, 0], storlek: [0.012, 0.035], axel: 'z' },
     ] },
+  { id: 'ccv', namn: 'CCV - oljeavskiljare med membran (vevhusventilation)', grupp: 'motor', ref: '63, 93, B38', beskrivning: 'Vevhusventilationens oljeavskiljare. På tidiga N52 (som GGG, 2006) en egen del på motorblockets vänstra sida (insugssidan), under insugsgrenröret. Leder vevhusgaserna till insuget; membranet reglerar undertrycket. Ett trasigt membran släpper in omätt luft, vilket ger mager blandning på tomgång.',
+    source: K_ETK + ' (11 61 7 531 423); läge under insugsröret enligt Schmiedmann och Turner Motorsport (tidig N52). Exakt läge och form ej uppmätt.', approx: true, ram: 'motor', pos: [0, 0.13, -0.17], former: [
+      { form: 'rbox', pos: [0, 0, 0], storlek: [0.22, 0.09, 0.06] },
+      { form: 'cylinder', pos: [0.04, 0, -0.035], storlek: [0.03, 0.012], axel: 'z' },
+      { form: 'tube', radie: 0.009, banor: [[[-0.08, 0.04, -0.02], [-0.10, 0.10, -0.10], [-0.10, 0.13, -0.16]]] },
+    ] },
   { id: 'spridare', namn: 'Spridare (6 st) och bränsleskena', grupp: 'motor', ref: '64 U.5, 39', beskrivning: 'Portspridare, en per cylinder, i insugskanalerna under insugsgrenröret på vänster sida. Matas av bränsleskenan. Cylinder 1 längst fram.',
     source: K_ETK + ' (13 53 7 531 634, 6 st; 13 53 Bränsleskena). Läge under insugsgrenröret enligt BMW:s reparationsanvisning 13 53 240, ej uppmätt.', approx: true, ram: 'motor', pos: [0, 0.32, -0.16], former: [
       ...[-0.25, -0.15, -0.05, 0.05, 0.15, 0.25].map((x) => ({ form: 'cylinder', pos: [x, 0, 0], storlek: [0.009, 0.07], axel: 'y' })),
@@ -568,8 +574,12 @@ function filmBlock(filmer, rubrik) {
 const NOTER = {
   'vanos-backventiler': {
     arbete: 'Inte gjorda. Skruva ur, fotografera silarna, rengör, nya o-ringar, 15 Nm. Byt ventil bara om silen inte blir ren.',
-    inkop: 'O-ringar 11 36 7 507 729, 2 x 69 kr (köp nu). Ventil 11 36 7 541 692 original 549 kr/st, bara vid behov.',
-    timing: 'Vid AC-rörbytet, när höger hjulhus och AC-ledningen ändå är borta. Snarast om 2A87 kommer tillbaka.' },
+    inkop: 'O-ringar 11 36 7 507 729: hämtade 2026-12-16, 105 kr för två. Ventil 11 36 7 541 692 original 549 kr/st, bara vid behov.',
+    timing: 'Inte bestämt (2026-12-16). 2A87 har kommit tillbaka efter raderingen i oktober.' },
+  'ccv': {
+    arbete: 'Misstänkt läcka: trimmarna +35-45 % på tomgång men +4-13 % vid 2 500 rpm (93, 2026-12-16). Först handsktestet på oljelocket, sedan röktest. Byte kräver att insugsröret tas av.',
+    inkop: 'CCV original 11 61 7 531 423, ca 2 000 kr; med slangar ca 1,5-2,5 tkr (39). Köps först när testerna pekar hit.',
+    timing: 'Handsktestet nu. Bytet om handsktest eller röktest pekar på CCV:n.' },
   'spridare': {
     arbete: 'Inget konstaterat behov. Läs bränsletrimmarna per bank och deras absoluta värde i BimmerLink.',
     inkop: 'Bara vid behov: begagnad original 679 kr/st, ny original ca 2 300 kr/st. Byt bara den dåliga.',

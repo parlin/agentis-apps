@@ -1,5 +1,27 @@
 {
-  "generatedAt": "2026-10-17T23:41:03.224Z",
-  "deployed": [],
+  "generatedAt": "2026-12-16T15:20:15.942Z",
+  "deployed": [
+    {
+      "slug": "bil-dakkar-3d",
+      "title": "Bil-Dakkar - delkarta E91",
+      "description": "",
+      "url": "https://parlin.github.io/agentis-apps/bil-dakkar-3d/",
+      "lastCommit": "2026-11-08T01:40:04+01:00"
+    },
+    {
+      "slug": "prataleken",
+      "title": "Prataleken (kids voice game)",
+      "description": "",
+      "url": "https://prataleken.vercel.app",
+      "lastCommit": "2026-07-08T23:26:55Z"
+    },
+    {
+      "slug": "sleepy-hour",
+      "title": "Bed time",
+      "description": "",
+      "url": "https://parlin.github.io/agentis-apps/sleepy-hour/",
+      "lastCommit": "2026-04-24T00:32:53+02:00"
+    }
+  ],
   "pending": []
 }
